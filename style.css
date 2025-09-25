@@ -13,24 +13,24 @@ body {
   height: 100%;
 }
 
-h1 {
-  margin-bottom: 0;
-  font-size: 92px;
-  color: white;
-  text-align: center;
-}
-
-p {
-  font-size: 1rem;
-  margin: 0;
-  text-align: center;
-  color: white;
-}
-
 #textOverlay {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
+
+  h1 {
+    margin-bottom: 0;
+    font-size: 92px;
+    color: white;
+    text-align: center;
+  }
+
+  p {
+    font-size: 1rem;
+    margin: 0;
+    text-align: center;
+    color: white;
+  }
 }
